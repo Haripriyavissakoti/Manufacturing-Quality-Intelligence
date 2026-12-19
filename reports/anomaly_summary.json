@@ -1,0 +1,81 @@
+{
+  "algorithm": "Isolation Forest",
+  "contamination_parameter": 0.05,
+  "features_used": [
+    "X_Minimum",
+    "X_Maximum",
+    "Y_Minimum",
+    "Y_Maximum",
+    "Pixels_Areas",
+    "X_Perimeter",
+    "Y_Perimeter",
+    "Sum_of_Luminosity",
+    "Minimum_of_Luminosity",
+    "Maximum_of_Luminosity",
+    "Length_of_Conveyer",
+    "Steel_Plate_Thickness",
+    "Edges_Index",
+    "Empty_Index",
+    "Square_Index",
+    "Outside_X_Index",
+    "Edges_X_Index",
+    "Edges_Y_Index",
+    "Outside_Global_Index",
+    "LogOfAreas",
+    "Log_X_Index",
+    "Log_Y_Index",
+    "Orientation_Index",
+    "Luminosity_Index",
+    "SigmoidOfAreas"
+  ],
+  "feature_count": 25,
+  "total_samples": 1941,
+  "normal_count": 1844,
+  "anomaly_count": 97,
+  "anomaly_percentage": 5.0,
+  "anomaly_by_fault_type": [
+    {
+      "fault_type": "K_Scratch",
+      "total_samples": 391,
+      "anomaly_count": 35,
+      "anomaly_pct": 8.95
+    },
+    {
+      "fault_type": "Other_Faults",
+      "total_samples": 673,
+      "anomaly_count": 43,
+      "anomaly_pct": 6.39
+    },
+    {
+      "fault_type": "Pastry",
+      "total_samples": 158,
+      "anomaly_count": 8,
+      "anomaly_pct": 5.06
+    },
+    {
+      "fault_type": "Z_Scratch",
+      "total_samples": 190,
+      "anomaly_count": 6,
+      "anomaly_pct": 3.16
+    },
+    {
+      "fault_type": "Bumps",
+      "total_samples": 402,
+      "anomaly_count": 5,
+      "anomaly_pct": 1.24
+    },
+    {
+      "fault_type": "Dirtiness",
+      "total_samples": 55,
+      "anomaly_count": 0,
+      "anomaly_pct": 0.0
+    },
+    {
+      "fault_type": "Stains",
+      "total_samples": 72,
+      "anomaly_count": 0,
+      "anomaly_pct": 0.0
+    }
+  ],
+  "interpretation_note": "Flagged observations represent statistically unusual feature combinations relative to the dataset. An anomaly flag does not automatically confirm a defective product or physical machine failure."
+}

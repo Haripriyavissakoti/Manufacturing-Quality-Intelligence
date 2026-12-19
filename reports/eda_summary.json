@@ -1,0 +1,110 @@
+{
+  "total_samples": 1941,
+  "feature_count": 27,
+  "fault_categories": 7,
+  "fault_counts": {
+    "Other_Faults": 673,
+    "Bumps": 402,
+    "K_Scratch": 391,
+    "Z_Scratch": 190,
+    "Pastry": 158,
+    "Stains": 72,
+    "Dirtiness": 55
+  },
+  "imbalance_ratio_max_to_min": 12.24,
+  "most_frequent_fault": "Other_Faults",
+  "least_frequent_fault": "Dirtiness",
+  "strong_correlations_abs_ge_0_80": [
+    {
+      "feature_1": "Y_Minimum",
+      "feature_2": "Y_Maximum",
+      "pearson_r": 1.0
+    },
+    {
+      "feature_1": "TypeOfSteel_A300",
+      "feature_2": "TypeOfSteel_A400",
+      "pearson_r": -1.0
+    },
+    {
+      "feature_1": "X_Minimum",
+      "feature_2": "X_Maximum",
+      "pearson_r": 0.9883
+    },
+    {
+      "feature_1": "Pixels_Areas",
+      "feature_2": "Sum_of_Luminosity",
+      "pearson_r": 0.979
+    },
+    {
+      "feature_1": "Pixels_Areas",
+      "feature_2": "X_Perimeter",
+      "pearson_r": 0.9666
+    },
+    {
+      "feature_1": "X_Perimeter",
+      "feature_2": "Sum_of_Luminosity",
+      "pearson_r": 0.913
+    },
+    {
+      "feature_1": "X_Perimeter",
+      "feature_2": "Y_Perimeter",
+      "pearson_r": 0.9124
+    },
+    {
+      "feature_1": "LogOfAreas",
+      "feature_2": "Log_X_Index",
+      "pearson_r": 0.8889
+    },
+    {
+      "feature_1": "LogOfAreas",
+      "feature_2": "Log_Y_Index",
+      "pearson_r": 0.883
+    },
+    {
+      "feature_1": "LogOfAreas",
+      "feature_2": "SigmoidOfAreas",
+      "pearson_r": 0.8778
+    },
+    {
+      "feature_1": "Maximum_of_Luminosity",
+      "feature_2": "Luminosity_Index",
+      "pearson_r": 0.8702
+    },
+    {
+      "feature_1": "Outside_Global_Index",
+      "feature_2": "Orientation_Index",
+      "pearson_r": 0.8627
+    },
+    {
+      "feature_1": "Edges_Y_Index",
+      "feature_2": "Log_X_Index",
+      "pearson_r": -0.8554
+    },
+    {
+      "feature_1": "Log_Y_Index",
+      "feature_2": "SigmoidOfAreas",
+      "pearson_r": 0.8382
+    },
+    {
+      "feature_1": "Pixels_Areas",
+      "feature_2": "Y_Perimeter",
+      "pearson_r": 0.8272
+    },
+    {
+      "feature_1": "Outside_X_Index",
+      "feature_2": "Log_X_Index",
+      "pearson_r": 0.8202
+    }
+  ],
+  "most_skewed_features_abs_skew": {
+    "Y_Perimeter": 39.293,
+    "X_Perimeter": 21.539,
+    "Pixels_Areas": 14.084,
+    "Sum_of_Luminosity": 7.731,
+    "Outside_X_Index": 5.182,
+    "Y_Minimum": 2.811,
+    "Y_Maximum": 2.811,
+    "Steel_Plate_Thickness": 2.207
+  },
+  "note": "Statistical correlations and feature distributions show associations only and do not establish causation."
+}

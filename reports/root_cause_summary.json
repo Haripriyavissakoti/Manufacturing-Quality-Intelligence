@@ -1,0 +1,69 @@
+{
+  "top_5_rf_features": [
+    {
+      "feature": "Length_of_Conveyer",
+      "rf_importance": 0.06488,
+      "permutation_importance_mean": 0.08887,
+      "permutation_importance_std": 0.01332
+    },
+    {
+      "feature": "Pixels_Areas",
+      "rf_importance": 0.06198,
+      "permutation_importance_mean": -0.00707,
+      "permutation_importance_std": 0.0044
+    },
+    {
+      "feature": "LogOfAreas",
+      "rf_importance": 0.05744,
+      "permutation_importance_mean": -0.00417,
+      "permutation_importance_std": 0.00344
+    },
+    {
+      "feature": "Outside_X_Index",
+      "rf_importance": 0.05298,
+      "permutation_importance_mean": 0.01393,
+      "permutation_importance_std": 0.00448
+    },
+    {
+      "feature": "Sum_of_Luminosity",
+      "rf_importance": 0.04936,
+      "permutation_importance_mean": -0.00572,
+      "permutation_importance_std": 0.00509
+    }
+  ],
+  "top_5_permutation_features": [
+    {
+      "feature": "Length_of_Conveyer",
+      "rf_importance": 0.06488,
+      "permutation_importance_mean": 0.08887,
+      "permutation_importance_std": 0.01332
+    },
+    {
+      "feature": "Steel_Plate_Thickness",
+      "rf_importance": 0.04445,
+      "permutation_importance_mean": 0.02769,
+      "permutation_importance_std": 0.00933
+    },
+    {
+      "feature": "TypeOfSteel_A400",
+      "rf_importance": 0.02065,
+      "permutation_importance_mean": 0.02147,
+      "permutation_importance_std": 0.00865
+    },
+    {
+      "feature": "TypeOfSteel_A300",
+      "rf_importance": 0.02197,
+      "permutation_importance_mean": 0.0195,
+      "permutation_importance_std": 0.00938
+    },
+    {
+      "feature": "X_Minimum",
+      "rf_importance": 0.04395,
+      "permutation_importance_mean": 0.01896,
+      "permutation_importance_std": 0.0071
+    }
+  ],
+  "significant_kruskal_features_count": 27,
+  "total_features_tested": 27,
+  "disclaimer": "Dataset lacks process history, timestamps, and equipment logs. Results describe statistical associations, not confirmed physical root causes."
+}

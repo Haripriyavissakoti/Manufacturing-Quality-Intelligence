@@ -1,0 +1,8 @@
+fault_type,total_samples,anomaly_count,anomaly_pct
+K_Scratch,391,35,8.95
+Other_Faults,673,43,6.39
+Pastry,158,8,5.06
+Z_Scratch,190,6,3.16
+Bumps,402,5,1.24
+Dirtiness,55,0,0.0
+Stains,72,0,0.0
